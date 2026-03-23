@@ -1,0 +1,25 @@
+server:
+  port: 8082
+
+spring:
+  application:
+    name: jesus.huaripaucar
+  r2dbc:
+    url: r2dbc:postgresql://ep-aged-field-acmrt85a.sa-east-1.aws.neon.tech/jesus_huaripaucar_18?sslmode=require&options=endpoint%3Dep-aged-field-acmrt85a
+    username: neondb_owner
+    password: npg_SNTXMAnifO26
+  sql:
+    init:
+      mode: never
+
+logging:
+  level:
+    org.springframework.r2dbc: DEBUG
+
+springdoc:
+  api-docs:
+    enabled: true
+    path: /api-docs
+  swagger-ui:
+    enabled: true
+    path: /swagger-ui.html
